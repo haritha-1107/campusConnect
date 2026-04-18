@@ -1,0 +1,43 @@
+{
+  "users": [
+    { "name": "Dr. Rajesh Kumar", "email": "admin@campus.edu", "password": "Admin@123", "role": "admin", "department": "Administration" },
+    { "name": "Prof. Meena Sharma", "email": "faculty@campus.edu", "password": "Faculty@123", "role": "faculty", "department": "CSE" },
+    { "name": "Haritha Allamraju", "email": "student@campus.edu", "password": "Student@123", "role": "student", "department": "CSE" }
+  ],
+  "events": [
+    {
+      "title": "Campus Placement Drive — TCS & Infosys",
+      "description": "TCS and Infosys are conducting a joint on-campus recruitment drive for 2026 batch students. Eligible branches: CSE, ECE, IT. Students must carry updated resume, all semester marksheets, and a valid college ID. Written test followed by technical and HR rounds. Registration is mandatory — walkins will not be entertained.",
+      "date": "2026-05-10T09:00:00.000Z"
+    },
+    {
+      "title": "National Level Hackathon — HackPTU 2026",
+      "description": "PTU's annual 24-hour national hackathon is back. This year's theme is AI for Social Good. Teams of 2–4 students can participate. Problem statements will be released 30 minutes before the event. Prizes worth ₹1,50,000. Food and accommodation provided for outstation participants. Register before April 30.",
+      "date": "2026-05-18T08:00:00.000Z"
+    },
+    {
+      "title": "Workshop on Full Stack Web Development",
+      "description": "A two-day hands-on workshop covering the MERN stack — MongoDB, Express.js, React, and Node.js. Conducted by alumni working at top product companies. Participants will build and deploy a real project by the end of the workshop. Laptops mandatory. Limited seats — first come first served.",
+      "date": "2026-05-25T10:00:00.000Z"
+    },
+    {
+      "title": "Alumni Talk Series — Life After Engineering",
+      "description": "Join us for an evening with PTU alumni who are now working at Google, Microsoft, and various startups. They will share their journey, how they cracked interviews, and what the industry actually expects from fresh graduates. Open to all students. Q&A session will follow the talk.",
+      "date": "2026-05-30T17:00:00.000Z"
+    }
+  ],
+  "announcements": [
+    {
+      "title": "End Semester Examination Schedule — May 2026",
+      "message": "The end semester examination schedule for May 2026 has been released. Students are advised to check the timetable on the university portal and report any discrepancies to the examination cell before April 25. Hall tickets will be issued to students with no pending dues."
+    },
+    {
+      "title": "Internship Certificate Submission Deadline",
+      "message": "Students who completed internships during the semester break must submit their completion certificates to the department office by April 30. Late submissions will not be considered for grade credit. Certificates must be signed and stamped by the company HR."
+    },
+    {
+      "title": "Anti-Ragging Committee Meeting",
+      "message": "All hostel wardens and student representatives are required to attend the Anti-Ragging Committee meeting on April 22 at 11:00 AM in the conference hall. Attendance is mandatory."
+    }
+  ]
+}
